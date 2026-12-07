@@ -76,8 +76,6 @@ async function init() {
     if (!res.ok) throw new Error("Could not load intake list");
     const data = await res.json();
     intakes = data.intakes || [];
-    if (data.campaignImage) document.querySelector("#campaign-image").src = data.campaignImage;
-    if (data.campaignCaption) document.querySelector("#campaign-caption").textContent = data.campaignCaption;
     renderFilters();render();
   } catch(err) {
     grid.innerHTML = `<div class="loading-card">The intake list could not be loaded. Please try refreshing.</div>`;

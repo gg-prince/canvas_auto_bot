@@ -265,51 +265,6 @@ left:4%;
 font-size:20px
 }
 
-.campaign-section{
-padding:55px 7vw;
-display:grid;
-grid-template-columns:minmax(0,1fr) minmax(0,.9fr);
-gap:5vw;
-align-items:center;
-background:#fff;
-max-width:1400px;
-margin:0 auto
-}
-.campaign-image-wrap{
-border-radius:26px;
-overflow:hidden;
-min-height:280px;
-background:#f7ebdc;
-display:grid;
-place-items:center
-}
-.campaign-image-wrap img{
-width:100%;
-height:100%;
-min-height:280px;
-object-fit:cover
-}
-.campaign-copy h2,.section-heading h2,.how-heading h2{
-font:800 clamp(30px,3.4vw,44px)/1.15 Manrope,sans-serif;
-letter-spacing:-.04em;
-margin:0 0 15px
-}
-.campaign-copy h2 span{
-color:var(--orange)
-}
-.campaign-copy>p:not(.eyebrow){
-color:var(--muted);
-line-height:1.75;
-max-width:500px
-}
-.campaign-caption{
-margin-top:22px;
-border-left:3px solid var(--orange);
-padding-left:12px;
-font-size:13px;
-color:var(--muted)
-}
-
 .intakes-section{
 padding:80px 7vw;
 max-width:1400px;
@@ -781,12 +736,6 @@ max-width:520px;
 width:100%;
 margin:auto
 }
-.campaign-section{
-grid-template-columns:1fr
-}
-.campaign-image-wrap{
-max-height:400px
-}
 .intake-grid{
 grid-template-columns:repeat(2,minmax(0,1fr))
 }
@@ -829,12 +778,6 @@ height:230px
 }
 .cow-sticker{
 width:110px
-}
-.campaign-section{
-padding:35px 22px
-}
-.campaign-image-wrap,.campaign-image-wrap img{
-min-height:220px
 }
 .intakes-section{
 padding:55px 22px
